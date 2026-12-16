@@ -69,7 +69,7 @@ export default function showCalendar(targetElm, yearFromHash, monthFromHash, day
                 .sort((a, b) => a.year - b.year)
                 .map(e => ({
                     year: e.year,
-                    yearsAgo: yearsAgoText(todayY - e.year),
+                    yearsAgo: yearsAgoText(year - e.year),
                     hasTitle: Boolean(e.title),
                     title: e.title,
                     text: e.text
